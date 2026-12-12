@@ -8,4 +8,9 @@ Free AI: Pollinations (text + image, no key). History is stored in server/data.j
 
 
 #Screensots
+<img width="1920" height="1020" alt="Screenshot 2026-12-13 031126" src="https://github.com/user-attachments/assets/5c373546-9b57-41a5-ae9d-b620f9da6788" />
+
 <img width="1920" height="1020" alt="Screenshot 2026-12-13 031126" src="https://github.com/user-attachments/assets/dd67e3ea-df7a-494c-9a1b-ae7e85fbfef1" />
+
+<img width="1920" height="1020" alt="Screenshot 2026-12-13 031126" src="https://github.com/user-attachments/assets/945c71ce-4af1-4e26-b0a5-b565077f701e" />
+
